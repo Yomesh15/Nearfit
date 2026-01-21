@@ -1,0 +1,122 @@
+/* ===== AUTH CONTAINER ===== */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f8f9fa;
+    padding: 20px;
+}
+
+/* ===== CARD ===== */
+.auth-card {
+    margin-top: -60px;
+    background: #ffffff;
+    width: 400px;
+    max-width: 95%;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 40px;
+    padding-bottom: 26px;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.auth-card:hover {
+    transform: translateY(-5px);
+}
+
+/* ===== HEADER ===== */
+.auth-card h2 {
+    color: #0d6efd;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.auth-card p {
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* ===== FORM ===== */
+.auth-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.auth-card form input {
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.auth-card form input:focus {
+    border-color: #0d6efd;
+}
+
+/* ===== BUTTON ===== */
+.auth-card form button {
+    padding: 12px 0;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 25px;
+    border: none;
+    background: #0d6efd;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.auth-card form button:hover {
+    background: #084298;
+    transform: translateY(-2px);
+}
+
+/* ===== TOGGLE TEXT ===== */
+.toggle-text {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.toggle-text span {
+    color: #0d6efd;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.toggle-text span:hover {
+    text-decoration: underline;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 992px) {
+    .auth-card {
+        padding: 35px 25px;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 576px) {
+    .auth-card {
+        padding: 30px 20px;
+    }
+
+    .auth-card h2 {
+        font-size: 1.7rem;
+    }
+
+    .auth-card p,
+    .toggle-text {
+        font-size: 0.85rem;
+    }
+}
